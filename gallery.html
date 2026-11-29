@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Галерея — Кав’ярня «Чудовий ранок Момент»</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo" data-i18n="brand_name">Кав’ярня «Чудовий ранок Момент»</a>
+            <nav class="main-nav" id="mainNav">
+                <a href="index.html" class="nav-link" data-i18n="nav_home">Головна</a>
+                <a href="about.html" class="nav-link" data-i18n="nav_about">Про нас</a>
+                <a href="services.html" class="nav-link" data-i18n="nav_services">Меню</a>
+                <a href="gallery.html" class="nav-link active" data-i18n="nav_gallery">Галерея</a>
+                <a href="contacts.html" class="nav-link" data-i18n="nav_contacts">Контакти</a>
+            </nav>
+            <div class="header-actions">
+                <div class="lang-switcher">
+                    <button class="lang-btn active" data-lang="uk">UA</button>
+                    <button class="lang-btn" data-lang="ru">RU</button>
+                    <button class="lang-btn" data-lang="en">EN</button>
+                </div>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1 data-i18n="gallery_page_title">Фотогалерея</h1>
+                <p data-i18n="gallery_page_subtitle">Затишна атмосфера, наші страви, напої та деталі інтер'єру</p>
+            </div>
+        </section>
+
+        <section class="gallery-section py-section">
+            <div class="container">
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="images/photo-01.jpg" alt="Інтер'єр кав'ярні з кавомашиною та квітами" loading="lazy">
+                        <div class="gallery-caption" data-i18n="gal_1">Інтер'єр кав'ярні: стійка бариста, кавомашина та букет білих квітів на підвіконні</div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/photo-02.jpg" alt="Капучино, круасан і десерт на столі" loading="lazy">
+                        <div class="gallery-caption" data-i18n="gal_2">Сніданок у кав'ярні: дві чашки капучино, круасан з ягідною начинкою та шматок чізкейку</div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/photo-03.jpg" alt="Холодна кава з соком у кав'ярні" loading="lazy">
+                        <div class="gallery-caption" data-i18n="gal_3">Дві склянки холодної кави з апельсиновим соком на столі в кав'ярні</div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/photo-04.jpg" alt="Літня тераса кав'ярні з столиками" loading="lazy">
+                        <div class="gallery-caption" data-i18n="gal_4">Літня тераса кав'ярні з невеликими дерев'яними столиками та пледами біля великого вікна</div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/photo-05.jpg" alt="Полиця з книгами та декором в інтер'єрі" loading="lazy">
+                        <div class="gallery-caption" data-i18n="gal_5">Дерев'яна полиця на цегляній стіні з книгами, декором та кімнатною рослиною</div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/photo-08.jpg" alt="Карамельний чізкейк з горіхами" loading="lazy">
+                        <div class="gallery-caption" data-i18n="gal_6">Шматок карамельного чізкейку з горіхами на тарілці та торт 'Наполеон' на задньому плані</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h4 data-i18n="brand_name">Кав’ярня «Чудовий ранок Момент»</h4>
+                <p data-i18n="footer_slogan">Місце, де кожен день починається з ароматної кави.</p>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_hours_title">Графік роботи</h4>
+                <p>Пн-Нд: 08:00 - 21:00</p>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_contacts_title">Контакти</h4>
+                <p>вул. Євгена Коновальця, 17, Золочів, Львівська область, 80700</p>
+                <p>Тел: <a href="tel:+380984888067">+380 98 488 8067</a></p>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/chudovyi_ranok_moment/" target="_blank" rel="noopener">Instagram</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 Кав’ярня «Чудовий ранок Момент». <span data-i18n="rights">Усі права захищені.</span></p>
+        </div>
+    </footer>
+
+    <script src="assets/script.js"></script>
+</body>
+</html>
